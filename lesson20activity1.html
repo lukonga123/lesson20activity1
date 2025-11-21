@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>object in javascript</title>
+    </head>
+    <body>
+        <h1 id="result"></h1>
+        <h1 id="result2"></h1>
+        <h1 id="result3"></h1>
+        <h1 id="result4"></h1>
+        <h1 id="result5"></h1>
+        <h1 id="result6"></h1>
+      <script>
+        var student={
+            name: "Alex Harry",
+            grade: 9,
+            age: 15,
+            subject: ["Math", "Science","English", "History"]
+        }
+        document.getElementById("result").innerHTML = student.name
+        document.getElementById("result2").innerHTML = student.subject
+        student.age = 18
+        document.getElementById("result3").innerHTML = student.age
+        document.getElementById("result4").innerHTML = Object.keys(student)
+        document.getElementById("result5").innerHTML = Object.values(student)
+        document.getElementById("result6").innerHTML = student.hasOwnProperty("grade")
+</script>
+    </body>
+</html>
